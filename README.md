@@ -421,4 +421,29 @@ This application is an educational prototype designed for local execution.
 
 
 Developed as part of the CodeAlpha C++ Programming Internship to demonstrate practical C++ development and authentication security concepts.
+## 📸 Application Screenshots
+
+### 1. Main Menu
+![Main Menu](screenshots/01_Main_Menu.png)
+
+### 2. User Registration
+![Registration](screenshots/02_Registration.png)
+
+### 3. Password Strength Validation
+![Weak Password](screenshots/03_Weak_Password.png)
+
+### 4. Successful Login and Dashboard
+![Login](screenshots/04_Successful_Login.png)
+
+### 5. Security Information
+![Security](screenshots/06_Security_Information.png)
+
+### 6. Change Password
+![Change Password](screenshots/07_Change_Password.png)
+
+### 7. Account Lock Protection
+![Account Lock](screenshots/08_Account_Lock.png)
+
+### 8. Final Verification
+![Verification](screenshots/09_Final_Verification.png)
 
