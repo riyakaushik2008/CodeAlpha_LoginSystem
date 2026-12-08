@@ -1,0 +1,21 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.dll
+
+# Private user data
+users.txt
+users.db
+users.tmp
+
+# IDE settings
+.vscode/
+
+# Build directories
+build/
+dist/
+
+# Temporary files
+*.tmp
+*.log
